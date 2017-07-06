@@ -5,5 +5,6 @@ to use this package you should first download the keyvalue4j.jar from [here](htt
 to your code.   
 
 then you have to construct the connection object by using KeyValueAPI constructor. this class has two kind of constructor.   
+
 1-    `KeyValueAPI(password,repository)`   
 for java beginners this constructor is recommended. it creates data repositories in the current app directory. password is a String and should be between 1 to 32 character. for better categorizing you can have as many repository as you want. these repositories can have different passwords. each KeyValueAPI object can only handle one repository.
