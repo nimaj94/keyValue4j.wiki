@@ -14,6 +14,6 @@ if you need higher security level this constructor is suitable for you. password
 
 ##### 3- use the methods     
  **+ `SetObject(key,Object)`**  
-this method store intended objects with it's identifiers (key). key is a String an it can be any thing. object can be default Data Types, serializable objects and arrays. if you want to store instances form your own classes you have to extend those classes from Value class. example:   
+this method store intended objects with it's identifiers (key). key is a String and it can be any thing. object can be default Data Types, serializable objects and arrays. if you want to store instances form your own classes you have to extend those classes from Value class. example:   
 `public class Student extends Value`     
 **+ `GetObject(key)`**
