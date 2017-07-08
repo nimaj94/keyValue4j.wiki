@@ -10,10 +10,11 @@ to use this package you should
 1. `KeyValueAPI(password,repository)`   
 for java beginners this constructor is recommended. it creates data repositories in the current app directory. password is a String and should be between 1 to 32 characters. repository argument is also a String and it specifies name of the repository to store and restore data. for better categorizing you can have as many repositories as you want. these repositories can have different passwords. each KeyValueAPI object only handle one repository.    
 2. `KeyValueAPI(password,secondPassword,repository,directory)`     
-if you need higher security level this constructor is suitable for you. password is a String and should be between 1 to 32 characters. secondPassword is a String too and should be between 1 to 16 character. it's recommended to use maximum characters counts. you can set directory for your repositories by using directory argument in constructor method. you also have specify your repository name for current object. for better categorizing you can have as many repositories as you want. these repositories can have different passwords. each KeyValueAPI object only handle one repository.     
+if you need higher security level this constructor is suitable for you. password is a String and should be between 1 to 32 characters. secondPassword is a String too and should be between 1 to 16 character. it's recommended to use maximum characters counts. you can set directory for your repositories by using directory argument in constructor method. you also have to specify your repository name for current object. for better categorizing you can have as many repositories as you want. these repositories can have different passwords. each KeyValueAPI object only handle one repository.     
 
 ##### 3- use the methods     
  **+ `SetObject(key,Object)`**  
 this method store intended objects with it's identifiers (key). key is a String and it can be any thing. object can be default Data Types, serializable objects and arrays. if you want to store instances form your own classes you have to extend those classes from Value class. example:   
 `public class Student extends Value`     
 **+ `GetObject(key)`**
+if you have stored an object, by giving it's key to this method you can restore that object. be aware to cast the returned object to your intended class.
