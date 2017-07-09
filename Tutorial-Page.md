@@ -18,3 +18,11 @@ this method store intended objects with it's identifiers (key). key is a String 
 `public class Student extends Value`     
 **+ `GetObject(key)`**
 if you have stored an object, by giving it's key to this method you can restore that object. be aware to cast the returned object to your intended class (type).
+**+ `getAllKeys()`**
+this method return all the keys of the current repository as list of Strings (`List<String>`).    
+**+ `remove(key)`**
+it will remove the object associated with the input key.
+**+ `containKey(key)`**
+this method shows whether if the input key is already exist or not, by returning a Boolean variable.    
+**+ `removeRepository()`**
+by calling this method the current repository of the connection will be deleted physically.
