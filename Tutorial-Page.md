@@ -15,9 +15,9 @@ if you need higher security level this constructor is suitable for you. password
 ##### 3- use the methods     
  **+ `SetObject(key,Object)`**  
 this method store intended objects with it's identifiers (key). key is a String and it can be any thing. object can be default Data Types, serializable objects and arrays. if you want to store instances form your own classes you have to extend those classes from Value class. example:   
-`public class Student extends Value`     
+`public class Student extends Value`      
 **+ `GetObject(key)`**
-if you have stored an object, by giving it's key to this method you can restore that object. be aware to cast the returned object to your intended class (type).
+if you have stored an object, by giving it's key to this method you can restore that object. be aware to cast the returned object to your intended class (type).           
 **+ `getAllKeys()`**
 this method return all the keys of the current repository as list of Strings (`List<String>`).    
 **+ `remove(key)`**
