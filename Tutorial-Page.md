@@ -13,16 +13,16 @@ for java beginners this constructor is recommended. it creates data repositories
 if you need higher security level this constructor is suitable for you. password is a String and should be between 1 to 32 characters. secondPassword is a String too and should be between 1 to 16 character. it's recommended to use maximum characters counts. you can set directory for your repositories by using directory argument in constructor method. you also have to specify your repository name for current object. for better categorizing you can have as many repositories as you want. these repositories can have different passwords. each KeyValueAPI object only handle one repository.     
 
 ##### 3- use the methods     
- **+ `SetObject(key,Object)`**  
+ **+ `SetObject(key,Object)`**           
 this method store intended objects with it's identifiers (key). key is a String and it can be any thing. object can be default Data Types, serializable objects and arrays. if you want to store instances form your own classes you have to extend those classes from Value class. example:   
 `public class Student extends Value`      
-**+ `GetObject(key)`**
+**+ `GetObject(key)`**           
 if you have stored an object, by giving it's key to this method you can restore that object. be aware to cast the returned object to your intended class (type).           
-**+ `getAllKeys()`**
+**+ `getAllKeys()`**       
 this method return all the keys of the current repository as list of Strings (`List<String>`).    
-**+ `remove(key)`**
-it will remove the object associated with the input key.
-**+ `containKey(key)`**
-this method shows whether if the input key is already exist or not, by returning a Boolean variable.    
-**+ `removeRepository()`**
+**+ `remove(key)`**        
+it will remove the object associated with the input key.           
+**+ `containKey(key)`**       
+this method shows whether if the input key is already exist or not, by returning a Boolean variable.     
+**+ `removeRepository()`**       
 by calling this method the current repository of the connection will be deleted physically.
