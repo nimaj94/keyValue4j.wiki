@@ -30,5 +30,5 @@ by calling this method the current repository of the connection will be deleted 
 this method helps you to change the password of your repository. first argument is for your current password and second one is for new password. you can use this on both constructor modes and if you used second constructor it only changes the first password.       
 **+ `changePassword(oldPass,newPass,oldIV,newIV)`**       
 this method helps to change both passwords for your repository. first two arguments use for firs password and second two use for second password. you can use this on both constructor modes and if you used first constructor ,now you can set your second password too.        
-#### warning      
+#### warning   
 because of security concern after using `removeRepository()` , `changePassword(oldPass,newPass)` , `changePassword(oldPass,newPass,oldIV,newIV)` you should reconstruct your connection object. it is recommended to use this methods only if you are programming a repository manager. 
